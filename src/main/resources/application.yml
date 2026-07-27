@@ -1,0 +1,38 @@
+spring:
+  application:
+    name: spring-ai-gmailmcp
+  ai:
+    #    ollama:
+    #      chat:
+    #        model: llama3.1
+    anthropic:
+      api-key: ${ANTHROPIC_API_KEY}
+      chat:
+        model: claude-opus-4-8
+        max-tokens: 2048
+    mcp:
+      client:
+        enabled: true
+        name: gmail-client
+        version: 1.0.0
+        request-timeout: 30s
+        type: SYNC
+        toolcallback:
+          enabled: true
+        streamable-http:
+          connections:
+            gmail:
+              url: https://gmailmcp.googleapis.com
+
+server:
+  port: 9197
+
+# Watch validation fail, the error gets fed back, and the retry succeeds
+logging:
+  level:
+    root: info
+    org.mct : DEBUG
+    org.springframework.ai: INFO
+    org.springframework.ai.model.tool.DefaultToolCallingManager: DEBUG
+
+GMAIL_BEARER_TOKEN: AAAAAAAAAAAAAAAAAAAAAOm0%2BQEA
