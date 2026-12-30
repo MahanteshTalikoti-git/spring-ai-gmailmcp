@@ -9,7 +9,6 @@ Connect Gmail to Claude to quickly find important emails and understand long con
 I want to write MCP Client using Spring AI anthropic  and spring-ai-starter-mcp-client depdencies.
 Help we with the code
 
-
 http://localhost:9197/swagger-ui/index.html
 
 Example Prompts:
@@ -18,3 +17,5 @@ Find emails from Satya Nadella in the last 7 days.
 Summarize unread emails related to Spring AI.
 
 Show me the latest conversation with John about architecture review.
+
+Adding new. comments for verification purpose.
